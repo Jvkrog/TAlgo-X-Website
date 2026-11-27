@@ -498,7 +498,7 @@
           <li>Live chart &amp; order book</li>
           <li>Market State Engine</li>
           <li>Backtesting with reports</li>
-          <li>Hedge pairs &amp; dual hedge</li>
+          <li>Dual hedge &amp; hedge reports</li>
           <li>Entry gates &amp; risk limits</li>
           <li>AI trade review (observer-only)</li>
           <li>PM2 runtime &amp; recovery</li>
@@ -579,7 +579,7 @@
           <li>Market State Engine</li>
           <li>Strategy library &amp; custom builder</li>
           <li>Backtesting</li>
-          <li>Hedge pairs &amp; dual hedge</li>
+          <li>Dual hedge &amp; hedge reports</li>
           <li>TAlgo-AI trade review</li>
           <li>CLI packaging</li>
         </ul>
@@ -846,8 +846,8 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 (function featuresGrid(){
   const features = [
     { title: 'Terminal toolbox', desc: 'Add, start, stop, restart, roll, edit and back-test instruments from one menu that fits your screen — desktop or phone over SSH.' },
-    { title: 'Web dashboard', desc: 'Engine cards with live price, day change in points and percent, position and P&L, logs, and add / edit / backtest forms. The CLI stays fully supported.' },
-    { title: 'Live chart & order book', desc: 'Raw, Heikin-Ashi and Range Bar candles with a month of history, strategy overlays, touch and axis zoom, a pop-out page for a second monitor, and a live market-depth panel.' },
+    { title: 'Web dashboard', desc: 'Engine cards with live price, day change in points and percent, position and P&L, logs, dark and light themes, and add / edit / backtest forms. The CLI stays fully supported.' },
+    { title: 'Live chart & order book', desc: 'Raw, Heikin-Ashi and Range Bar candles with a month of history, strategy overlays, fill markers and entry-price lines, touch and axis zoom, a pop-out page for a second monitor, and a live market-depth panel.' },
     { title: '20+ strategies', desc: 'Dynamic Step Band family, ALMA bands, MA Slope, DPI, Daily HA Bias and more — each on its own timeframe, editable after deploy.' },
     { title: 'Custom strategy builder', desc: 'Compose indicators with entry and exit conditions in the toolbox or dashboard, then back-test and run them like any built-in.' },
     { title: 'Entry gates & risk controls', desc: 'Choppiness, volume, long-candle, higher-timeframe and daily Heikin-Ashi gates, ATR or hard stop-loss, daily-loss and session-target limits, and losing-trade / losing-reversal caps.' },
@@ -855,9 +855,9 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
     { title: 'Backtesting engine', desc: 'Strategy, instrument, timeframe, candle type and date range, with the same gates and limits as live — then a report you can read in the terminal or the dashboard.' },
     { title: 'Fill-accurate live P&L', desc: 'Live trades are booked at the broker\'s actual entry and exit fills, not the signal price, so limits and day totals use real numbers.' },
     { title: 'Market State Engine', desc: 'Trend, volatility, participation, structure and confidence per instrument, kept in its own database and never required to place an order.' },
-    { title: 'Hedge workflows', desc: 'Hedge pairs, and a dual-hedge engine that drives separate long and short legs across two broker accounts — each with its own backtests and reports.' },
-    { title: 'TAlgo-AI trade review', desc: 'Closed trades reviewed from the SQLite journal, with aggregate summaries. Observer-only: it never places, changes or closes an order.' },
-    { title: 'Runtime management', desc: 'PM2 lifecycle, per-engine logs, SQLite journals, Telegram alerts, and reconciliation against the broker on restart.' },
+    { title: 'Dual hedge', desc: 'A dual-hedge engine that drives separate long and short legs across two broker accounts — live cards with price and day change, fills and entry lines on the chart, and its own backtests with per-account reports.' },
+    { title: 'TAlgo-AI trade review', desc: 'Closed trades reviewed from the SQLite journal, with colour-coded commentary and aggregate summaries. Observer-only: it never places, changes or closes an order.' },
+    { title: 'Runtime management', desc: 'PM2 lifecycle, coloured per-engine logs that fit a phone screen, SQLite journals, Telegram alerts, and reconciliation against the broker on restart.' },
     { title: 'Paper and live', desc: 'The same engine in both modes; going live needs an explicit confirmation. Both need a broker account for data.' },
     { title: 'MCX and NSE', desc: 'Instruments resolved from the broker API, with contract roll policies and pins. Kite Connect is the supported broker today.' },
   ];
