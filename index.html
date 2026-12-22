@@ -370,10 +370,10 @@
       <a href="#why">Why TAlgo-X</a>
       <a href="#cli">CLI</a>
       <a href="#roadmap">Roadmap</a>
-      <a href="https://github.com/Jvkrog/TAlgo-X#readme" target="_blank" rel="noopener">Documentation</a>
+      <a href="https://github.com/Jvkrog/TAlgo-X-Executable#readme" target="_blank" rel="noopener">Documentation</a>
     </nav>
     <div class="nav-right">
-      <a class="gh" href="https://github.com/Jvkrog/TAlgo-X" target="_blank" rel="noopener">
+      <a class="gh" href="https://github.com/Jvkrog/TAlgo-X-Executable" target="_blank" rel="noopener">
         <span class="icon" data-icon="github"></span> GitHub
       </a>
       <a class="btn-primary" href="#install">Install CLI</a>
@@ -387,7 +387,7 @@
     <a href="#why">Why TAlgo-X</a>
     <a href="#cli">CLI</a>
     <a href="#roadmap">Roadmap</a>
-    <a href="https://github.com/Jvkrog/TAlgo-X#readme" target="_blank" rel="noopener">Documentation</a>
+    <a href="https://github.com/Jvkrog/TAlgo-X-Executable#readme" target="_blank" rel="noopener">Documentation</a>
     <a class="cta" href="#install">Install CLI →</a>
   </div>
 </header>
@@ -420,8 +420,8 @@
       <p class="tagline">TAlgo-X is a platform, not a script — 20+ built-in strategies and a custom strategy builder, a market-state scanner, hedge engines, a backtester, and a PM2-managed runtime, operated from a terminal toolbox or a live web dashboard with charts and an order book. Neither one replaces the other.</p>
       <div class="hero-links">
         <a class="btn-primary" href="#install"><span class="icon" data-icon="terminal"></span> Install CLI</a>
-        <a class="btn-outline" href="https://github.com/Jvkrog/TAlgo-X" target="_blank" rel="noopener"><span class="icon" data-icon="github"></span> GitHub</a>
-        <a class="btn-text" href="https://github.com/Jvkrog/TAlgo-X#readme" target="_blank" rel="noopener"><span class="icon" data-icon="book-open"></span> Documentation</a>
+        <a class="btn-outline" href="https://github.com/Jvkrog/TAlgo-X-Executable" target="_blank" rel="noopener"><span class="icon" data-icon="github"></span> GitHub</a>
+        <a class="btn-text" href="https://github.com/Jvkrog/TAlgo-X-Executable#readme" target="_blank" rel="noopener"><span class="icon" data-icon="book-open"></span> Documentation</a>
       </div>
     </div>
 
@@ -582,6 +582,7 @@
           <li>Dual hedge &amp; hedge reports</li>
           <li>TAlgo-AI trade review</li>
           <li>CLI packaging</li>
+          <li>Compiled binaries (Linux &amp; Windows)</li>
         </ul>
       </div>
       <div>
@@ -604,17 +605,17 @@
       <div class="install-glow"></div>
       <h2 style="margin:0 auto; max-width:none;">Install it and run your first paper session.</h2>
       <div class="install-cmds mono">
-        <div><span style="color:var(--green);margin-right:8px;">$</span>git clone https://github.com/Jvkrog/TAlgo-X</div>
-        <div><span style="color:var(--green);margin-right:8px;">$</span>cd TAlgo-X</div>
-        <div><span style="color:var(--green);margin-right:8px;">$</span>npm install</div>
-        <div><span style="color:var(--green);margin-right:8px;">$</span>npm link</div>
-        <div><span style="color:var(--green);margin-right:8px;">$</span>talgox</div>
-        <div><span style="color:var(--green);margin-right:8px;">$</span>npm run webdash</div>
+        <div><span style="color:var(--green);margin-right:8px;">$</span>git clone https://github.com/Jvkrog/TAlgo-X-Executable</div>
+        <div><span style="color:var(--green);margin-right:8px;">$</span>cd TAlgo-X-Executable</div>
+        <div><span style="color:var(--green);margin-right:8px;">$</span>bash scripts/fetch-binaries.sh</div>
+        <div><span style="color:var(--green);margin-right:8px;">$</span>bash scripts/setup.sh</div>
+        <div><span style="color:var(--green);margin-right:8px;">$</span>./bin/server</div>
       </div>
-      <p class="install-note mono">Requires Node.js 18+, Git and a Kite Connect broker account — paper and live execution both need one. PM2 installs with <span style="color:#C7D2CC;">npm install</span>. The dashboard opens at <span style="color:#C7D2CC;">localhost:4790</span>; set a dashboard PIN before exposing it to any network. Set the API key and access token from the CLI or the dashboard, and start in paper mode. Research software, not financial advice.</p>
+      <p class="install-note mono" style="margin-top:12px;">Windows (PowerShell): <span style="color:#C7D2CC;">gh release download -D bin --clobber</span>, then <span style="color:#C7D2CC;">.\scripts\setup.ps1</span> and <span style="color:#C7D2CC;">.\bin\server.exe</span>.</p>
+      <p class="install-note mono">Requires Node.js 18+, Git and a Kite Connect broker account — paper and live execution both need one. <span style="color:#C7D2CC;">TAlgo-X-Executable</span> is the public distribution: the WebDash and three live engines ship as prebuilt binaries (Linux and Windows, published on <a href="https://github.com/Jvkrog/TAlgo-X-Executable/releases" target="_blank" rel="noopener" style="color:var(--green);">GitHub Releases</a>), the rest of the runtime as readable source. The dashboard opens at <span style="color:#C7D2CC;">localhost:4790</span>; set a dashboard PIN before exposing it to any network. Set the API key and access token from the CLI or the dashboard, and start in paper mode. Research software, not financial advice.</p>
       <div class="install-cta">
-        <a class="btn-primary" style="display:inline-flex;align-items:center;gap:8px;" href="https://github.com/Jvkrog/TAlgo-X" target="_blank" rel="noopener"><span class="icon" data-icon="github"></span> View on GitHub</a>
-        <a class="btn-outline" href="https://github.com/Jvkrog/TAlgo-X#readme" target="_blank" rel="noopener"><span class="icon" data-icon="book-open"></span> Read the docs</a>
+        <a class="btn-primary" style="display:inline-flex;align-items:center;gap:8px;" href="https://github.com/Jvkrog/TAlgo-X-Executable" target="_blank" rel="noopener"><span class="icon" data-icon="github"></span> View on GitHub</a>
+        <a class="btn-outline" href="https://github.com/Jvkrog/TAlgo-X-Executable#readme" target="_blank" rel="noopener"><span class="icon" data-icon="book-open"></span> Read the docs</a>
       </div>
     </div>
   </div>
@@ -628,8 +629,8 @@
       <span class="sub">Autonomous Trading Infrastructure</span>
     </div>
     <div class="footer-links">
-      <a href="https://github.com/Jvkrog/TAlgo-X" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://github.com/Jvkrog/TAlgo-X#readme" target="_blank" rel="noopener">Documentation</a>
+      <a href="https://github.com/Jvkrog/TAlgo-X-Executable" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/Jvkrog/TAlgo-X-Executable#readme" target="_blank" rel="noopener">Documentation</a>
       <a href="#">Research</a>
       <a href="#">License</a>
     </div>
